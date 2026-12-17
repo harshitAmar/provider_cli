@@ -1,3 +1,1 @@
-class TestCModel {
-
-}
+class TestCModel {}

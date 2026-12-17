@@ -20,13 +20,12 @@ class MyApp extends StatelessWidget {
     return MultiProvider(
       providers: [
         ChangeNotifierProvider(create: (_) => TestCController()),
-// @provider_cli-provider-insert
+        // @provider_cli-provider-insert
       ],
       child: MaterialApp(
-  debugShowCheckedModeBanner: false,
-  routes: AppRoutes.routes,
-)
-,
+        debugShowCheckedModeBanner: false,
+        routes: AppRoutes.routes,
+      ),
     );
   }
 }

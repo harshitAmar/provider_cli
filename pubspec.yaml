@@ -1,9 +1,9 @@
 name: provider_cli
-description: A production-ready Flutter architecture generator CLI with Provider, DI, and modular structure.
-version: 0.0.3
+description: Generate Flutter feature scaffolding with configurable Provider integrations.
+version: 0.0.4
 homepage: https://github.com/harshitamar/provider_cli
 repository: https://github.com/harshitamar/provider_cli
-issue_tracker: https://github.com/yourusername/provider_cli/issues
+issue_tracker: https://github.com/harshitamar/provider_cli/issues
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
@@ -11,6 +11,8 @@ environment:
 dependencies:
   args: ^2.5.0
   path: ^1.9.0
+  yaml: ^3.1.3
+  yaml_edit: ^2.2.3
 dev_dependencies:
   test: ^1.24.0
 

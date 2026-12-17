@@ -8,5 +8,5 @@ final getIt = GetIt.instance;
 
 void setupDI() {
   getIt.registerLazySingleton<TestCRepository>(() => TestCRepositoryImpl());
-// @provider_cli-di-insert
+  // @provider_cli-di-insert
 }

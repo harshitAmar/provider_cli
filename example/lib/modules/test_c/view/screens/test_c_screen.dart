@@ -8,9 +8,7 @@ class TestCScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('TestC')),
-      body: const Center(
-        child: Text('TestC Screen'),
-      ),
+      body: const Center(child: Text('TestC Screen')),
     );
   }
 }

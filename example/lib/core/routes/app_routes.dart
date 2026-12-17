@@ -7,6 +7,6 @@ class AppRoutes {
   static Map<String, WidgetBuilder> routes = {
     '/test_c': (context) => const TestCScreen(),
 
-// @provider_cli-default-route-insert
+    // @provider_cli-default-route-insert
   };
 }
